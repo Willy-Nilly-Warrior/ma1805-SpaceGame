@@ -1,6 +1,6 @@
 # ma1805-SpaceGame (Meteor Fall)
 
-Pilot your spacecraft through a never-ending meteor shower. Dodge the falling meteors to score points, but watch out; the higher your score, the faster they fall. You have three units of energy, and every hit drains one. When your energy runs out, it's game over. Can you beat your high score?
+Pilot your spacecraft through a never-ending meteor shower. Dodge the falling meteors to score points, but the higher your score, the faster they fall. You have three units of energy, and every hit drains one. When your energy runs out, it's game over. Try to beat your high score!!!
 
 ***How to play***
 
